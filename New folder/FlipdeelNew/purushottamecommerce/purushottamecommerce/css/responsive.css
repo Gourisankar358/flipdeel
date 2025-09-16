@@ -1,0 +1,23 @@
+@media only screen and (max-width: 600px) {
+  .add-cart{
+  	margin-bottom: 10px;
+  }
+  .buyb{
+  	width: 100px;
+  }
+  .sicon{
+  	margin-top: 10px;
+  }
+
+  .has-search .form-control {
+    padding-right: 12px;
+    padding-left: 34px;
+    margin-top: 70px;
+}
+.dropdown-menu {
+	left: 130px!important;
+}
+
+
+
+}

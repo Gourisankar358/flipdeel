@@ -1,0 +1,124 @@
+.logincontent{
+	background: #143285;
+	text-align: left;
+	background-position: cover;
+	padding-top: 103px;
+    padding-bottom: 202px;
+
+}
+.logincontent img{
+	margin-bottom: 20px;
+}
+.container .icon {
+  position: relative;
+  float: left;
+  margin-left: 8px;
+  margin-top: -24px;
+  z-index: 2;
+  color: #222222;
+}
+	
+.container input{
+  /* to create space for placing icon*/
+  padding-left: 32px;
+  border-color: transparent;
+  /*background-color: #FFDE11;*/
+  border-radius: 10px;
+  -webkit-box-shadow: -1px 10px 20px -7px rgba(0,0,0,1);
+-moz-box-shadow: -1px 10px 20px -7px rgba(0,0,0,1);
+box-shadow: -1px 10px 20px -7px rgba(0,0,0,1);
+}
+
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #000000;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+.editpage{
+	background: #143285;
+}
+.new{
+	margin-top:-12px;
+}
+/*.ib{
+	border: red 3px solid;
+    border-radius: 48px;
+    padding-top: 20px;
+    padding-bottom:24px;
+
+}*/
+.transfer{
+	padding-bottom: 26px;
+    padding-top: 21px;
+}
+/*.transfer p{
+	color: #154478;
+font-size: 15px;
+font-weight: bold;
+text-shadow: #707275 1px 1px 1px;}*/
+
+.add{
+  color: #154478;
+font-size: 15px;
+font-weight: bold;
+text-shadow: #707275 1px 1px 1px;}
+
+}
+.new p{
+	color: #154478;
+font-size: 15px;
+font-weight: bold;
+text-shadow: #707275 1px 1px 1px;
+
+}
+.footer{
+	background: red;
+	color: #ffffff;
+	padding-top: 10px;
+padding-bottom: 10px;
+font-size: 15px;
+font-weight: bold;}
+.footer a{
+  color: #ffffff;
+}
+
+.add-account{
+  margin-top: 40px;
+  margin-bottom: 132px;
+}
+.image{
+  margin-top: 20px;
+}

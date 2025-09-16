@@ -1,0 +1,313 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Configuration;
+using System.Data;
+using System.Data.SqlClient;
+
+namespace purushottamecommerce
+{
+    public partial class singleold : System.Web.UI.Page
+    {
+
+
+
+
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (!IsPostBack)
+            {
+
+                SqlCommand cmdr1 = new SqlCommand("select * from submenu where menu_id=5 order by submenu_id desc");
+
+                DataSet dsr1 = clsDataElements.SelectStatement_passing_sqlcmd(cmdr1);
+
+                if (dsr1.Tables[0].Rows.Count > 0)
+                {
+                    rpt1.DataSource = dsr1.Tables[0];
+                    rpt1.DataBind();
+
+                }
+                else
+                {
+                    rpt1.DataSource = null;
+                    rpt1.DataBind();
+
+                }
+
+
+                SqlCommand cmdr2 = new SqlCommand("select * from submenu where menu_id=6 order by submenu_id desc");
+
+                DataSet dsr2 = clsDataElements.SelectStatement_passing_sqlcmd(cmdr2);
+
+                if (dsr2.Tables[0].Rows.Count > 0)
+                {
+                    rpt2.DataSource = dsr2.Tables[0];
+                    rpt2.DataBind();
+
+                }
+                else
+                {
+                    rpt2.DataSource = null;
+                    rpt2.DataBind();
+
+                }
+
+
+                SqlCommand cmdr3 = new SqlCommand("select * from submenu where menu_id=7 order by submenu_id desc");
+
+                DataSet dsr3 = clsDataElements.SelectStatement_passing_sqlcmd(cmdr3);
+
+                if (dsr3.Tables[0].Rows.Count > 0)
+                {
+                    rpt3.DataSource = dsr3.Tables[0];
+                    rpt3.DataBind();
+
+                }
+                else
+                {
+                    rpt3.DataSource = null;
+                    rpt3.DataBind();
+
+                }
+
+
+
+
+                SqlCommand cmdr4 = new SqlCommand("select * from submenu where menu_id=8 order by submenu_id desc");
+
+                DataSet dsr4 = clsDataElements.SelectStatement_passing_sqlcmd(cmdr4);
+
+                if (dsr4.Tables[0].Rows.Count > 0)
+                {
+                    rpt4.DataSource = dsr4.Tables[0];
+                    rpt4.DataBind();
+
+                }
+                else
+                {
+                    rpt4.DataSource = null;
+                    rpt4.DataBind();
+
+                }
+
+
+
+
+                SqlCommand cmdr5 = new SqlCommand("select * from submenu where menu_id=9 order by submenu_id desc");
+
+                DataSet dsr5 = clsDataElements.SelectStatement_passing_sqlcmd(cmdr5);
+
+                if (dsr5.Tables[0].Rows.Count > 0)
+                {
+                    rpt5.DataSource = dsr5.Tables[0];
+                    rpt5.DataBind();
+
+                }
+                else
+                {
+                    rpt5.DataSource = null;
+                    rpt5.DataBind();
+
+                }
+
+
+
+                SqlCommand cmdr6 = new SqlCommand("select * from submenu where menu_id=10 order by submenu_id desc");
+
+                DataSet dsr6 = clsDataElements.SelectStatement_passing_sqlcmd(cmdr6);
+
+                if (dsr6.Tables[0].Rows.Count > 0)
+                {
+                    rpt6.DataSource = dsr6.Tables[0];
+                    rpt6.DataBind();
+
+                }
+                else
+                {
+                    rpt6.DataSource = null;
+                    rpt6.DataBind();
+
+                }
+
+
+
+
+
+
+                SqlCommand cmdr7 = new SqlCommand("select * from submenu where menu_id=11 order by submenu_id desc");
+
+                DataSet dsr7 = clsDataElements.SelectStatement_passing_sqlcmd(cmdr7);
+
+                if (dsr7.Tables[0].Rows.Count > 0)
+                {
+                    rpt7.DataSource = dsr7.Tables[0];
+                    rpt7.DataBind();
+
+                }
+                else
+                {
+                    rpt7.DataSource = null;
+                    rpt7.DataBind();
+
+                }
+
+
+
+                SqlCommand cmdr8 = new SqlCommand("select * from submenu where menu_id=12 order by submenu_id desc");
+
+                DataSet dsr8 = clsDataElements.SelectStatement_passing_sqlcmd(cmdr8);
+
+                if (dsr8.Tables[0].Rows.Count > 0)
+                {
+                    rpt8.DataSource = dsr8.Tables[0];
+                    rpt8.DataBind();
+
+                }
+                else
+                {
+                    rpt8.DataSource = null;
+                    rpt8.DataBind();
+
+                }
+
+
+
+
+
+                SqlCommand cmdr9 = new SqlCommand("select * from submenu where menu_id=13 order by submenu_id desc");
+
+                DataSet dsr9 = clsDataElements.SelectStatement_passing_sqlcmd(cmdr9);
+
+                if (dsr9.Tables[0].Rows.Count > 0)
+                {
+                    rpt9.DataSource = dsr9.Tables[0];
+                    rpt9.DataBind();
+
+                }
+                else
+                {
+                    rpt9.DataSource = null;
+                    rpt9.DataBind();
+
+                }
+
+
+
+                SqlCommand cmdr10 = new SqlCommand("select * from submenu where menu_id=14 order by submenu_id desc");
+
+                DataSet dsr10 = clsDataElements.SelectStatement_passing_sqlcmd(cmdr10);
+
+                if (dsr10.Tables[0].Rows.Count > 0)
+                {
+                    rpt10.DataSource = dsr10.Tables[0];
+                    rpt10.DataBind();
+
+                }
+                else
+                {
+                    rpt10.DataSource = null;
+                    rpt10.DataBind();
+
+                }
+
+
+
+
+                if (Page.Request["id"] != null)
+                {
+
+                    SqlCommand cmd = new SqlCommand("select * from product_details where id='" + Page.Request["id"] + "'");
+
+                    DataSet ds = clsDataElements.SelectStatement_passing_sqlcmd(cmd);
+
+                    if (ds.Tables[0].Rows.Count > 0)
+                    {
+
+                        rptim.DataSource = ds.Tables[0];
+                        rptim.DataBind();
+
+
+                        lblName.Text = ds.Tables[0].Rows[0]["product_name"].ToString();
+
+
+
+                        lblAbout.Text = ds.Tables[0].Rows[0]["about_product"].ToString();
+
+
+                        lblDes.Text = ds.Tables[0].Rows[0]["product_desc"].ToString();
+
+
+
+
+
+
+                        if (ds.Tables[0].Rows[0]["operatorid"].ToString().ToUpper() == "FLIPDEEL")
+                        {
+
+
+
+                            Label1.Text = ds.Tables[0].Rows[0]["operatorid"].ToString();
+
+
+                        }
+
+
+
+
+                    }
+
+
+
+                    else
+                    {
+
+                        rptim.DataSource = null;
+                        rptim.DataBind();
+
+                    }
+
+
+
+
+
+
+
+
+
+
+
+                }
+
+
+
+
+
+
+
+
+
+
+            }
+
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    }
+}
